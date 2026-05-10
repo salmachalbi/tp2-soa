@@ -1,0 +1,11 @@
+target/
+*.jar
+*.class
+.settings/
+.project
+.classpath
+.DS_Store
+*.log
+Thumbs.db
+.idea/
+*.iml
